@@ -48,7 +48,11 @@ int main(int argc, char *argv[])
 			case 'w':
 				given_word = optarg;
 				break;
-
+			
+			case '?':
+				print_usage(stderr, EXIT_FAILURE);
+				break;
+			
 			case -1:
 				break;
 			
