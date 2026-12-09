@@ -19,3 +19,8 @@ wish
 # Ignore APUE compiled binaries
 02-apue-notes-and-examples/**/everett
 
+# Ignore OSTEP test folders, scripts, and starter READMEs
+01-ostep-warmups/**/tests/
+01-ostep-warmups/**/test-*.sh
+01-ostep-warmups/**/README.md
+
