@@ -8,13 +8,14 @@ tests-out/
 *.o
 *.dSYM/
 
-# Ignore compiled project binaries up to the shell
-wcat
-wgrep
-wzip
-wunzip
-reverse
-wish
+# Ignore compiled project binaries (anchored so project folders aren't ignored)
+/01-ostep-warmups/wcat/wcat
+/01-ostep-warmups/wgrep/wgrep
+/01-ostep-warmups/wzip/wzip
+/01-ostep-warmups/wunzip/wunzip
+/01-ostep-warmups/initial-reverse/reverse
+/01-ostep-warmups/processes-shell/wish
+
 
 # Ignore APUE compiled binaries
 02-apue-notes-and-examples/**/everett
