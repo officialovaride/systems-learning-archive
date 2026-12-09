@@ -63,14 +63,14 @@ int main(int argc, char *argv[])
 
 	if (num_of_words != 0) {
 		
-		printf("Hello,");
+		fputs("Hello,", stdout);
 
 		if (given_word != NULL) {
 			for (int i = 1; i <= num_of_words; i++)
 				printf(" %s", given_word);
 		} else {
 			for (int i = 1; i <= num_of_words; i++)
-				printf(" world");
+				fputs(" world", stdout);
 		}
 		printf("!\n");
 
@@ -88,7 +88,7 @@ int main(int argc, char *argv[])
 
 void print_usage(FILE *stream, int exit_code)
 {
-	fprintf(stream, "Usage: %s options [ inputfile... ]\n", 
+	fprintf(stream, "Usage: %s options [ opt-args...]\n", 
 	        program_name);
 	fprintf(stream,
 	        " -h		Print a short usage message and exit.\n"
@@ -101,7 +101,9 @@ void print_usage(FILE *stream, int exit_code)
 
 void hello_world(void)
 {
-	puts("Hello world!");
+	fputs("Hello world!", stdout);
+	putchar('\n');
+
 	exit(EXIT_SUCCESS);
 }
 
