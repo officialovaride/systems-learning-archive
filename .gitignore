@@ -25,3 +25,5 @@ tests-out/
 01-ostep-warmups/**/test-*.sh
 01-ostep-warmups/**/README.md
 
+*.swp
+term
