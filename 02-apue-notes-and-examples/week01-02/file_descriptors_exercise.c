@@ -22,12 +22,24 @@ int main(int argc, char *argv[])
 	char *in_file = argv[1];
 	int fd;
 
-	if ((fd = open(in_file, O_RDONLY) == -1)) {
+	if ((fd = open(in_file, O_RDONLY)) == -1) {
 		perror("open");
+		fputs("provide argument\n", stderr);
 		exit(EXIT_FAILURE);
 	}
 
 	printf("in_file descriptor = %d\n", fd);
+
+	FILE *fp;
+	if ((fp = fopen(in_file, "r")) == NULL) {
+		perror("fopen");
+		exit (EXIT_FAILURE);
+	}
+
+	/*	fp = fopen(in_file, "r");
+	fp = fopen(in_file, "r");
+	fp = fopen(in_file, "r"); */
 	
+	printf("fp descriptor = %d\n", fileno(fp));
 	return (EXIT_SUCCESS);
 }
