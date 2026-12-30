@@ -39,6 +39,8 @@ int main(int argc, char *argv[])
 	/*	fp = fopen(in_file, "r");
 	fp = fopen(in_file, "r");
 	fp = fopen(in_file, "r"); */
+
+	/* file descriptors increase as more files are opened */
 	
 	printf("fp descriptor = %d\n", fileno(fp));
 	return (EXIT_SUCCESS);
